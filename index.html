@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Portfolio</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="icon" href="assets/favicon.ico" />
+
+    <link rel="stylesheet" href="style.css">
+
+    <meta
+      name="description"
+      content="Portfolio of Chandana — Frontend Developer building beautiful websites, mobile apps and creative digital experiences."
+    />
+
+   
+  </head>
+  <body>
+    <div id="progress-bar"></div>
+
+    <header class="topbar">
+      <div class="logo">Chandana</div>
+
+      <button
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <i class="bi bi-list"></i>
+      </button>
+
+      <nav id="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li class="active">
+            <a href="#home">Home</a>
+          </li>
+
+          <li>
+            <a href="#about">About</a>
+          </li>
+
+          <li>
+            <a href="#projects">Projects</a>
+          </li>
+
+          <li>
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <div id="tsparticles" aria-hidden="true"></div>
+
+      <section class="section home" id="home">
+        <!-- Left -->
+        <div class="hero-text" data-aos="fade-right">
+          <p class="hello">Hi!, I'm</p>
+
+          <h1>Chandana</h1>
+
+          <h2>I'm a <span id="typing"></span></h2>
+
+          <p class="desc">
+           I enjoy turning ideas into beautiful digital experiences—from responsive websites to cozy mobile apps and creative AI projects.
+          </p>
+
+          <div class="buttons">
+            <a href="#projects" class="btn1"> View Projects </a>
+
+            <a
+              href="assets/Chandana N resume portfolio.pdf"
+              download
+              class="btn2"
+            >
+              Download Resume
+            </a>
+          </div>
+
+          <div class="socials" data-aos="fade-up" data-aos-delay="400">
+            <a
+              href="https://github.com/Chandanan14"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="GitHub"
+            >
+              <i class="bi bi-github"></i>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/chandanan14/"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="LinkedIn"
+            >
+              <i class="bi bi-linkedin"></i>
+            </a>
+
+            <a
+              href="#"
+              title="Instagram"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <div class="status">
+              <span>🟢 Available for Internships, collab and freelance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="hero-image" data-aos="fade-left">
+          <div class="glow"></div>
+
+          <div class="image-card">
+            <img src="assets/profile.png" alt="Profile photo of Chandana" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="about-container">
+          <div class="about-header" data-aos="fade-up">
+            <p class="about-tag">GET TO KNOW ME</p>
+
+            <h1>About Me</h1>
+
+            <p class="about-quote">
+              "If it feels cool and it didn't exist before, I want to try making
+              it."
+            </p>
+
+            <p class="about-intro">
+              I'm Chandana, a frontend developer and BCA student who enjoys
+              building websites, mobile apps, and creative digital experiences.
+              I love turning ideas into something real through clean design,
+              thoughtful code, and a bit of creativity.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <!-- Card 1 -->
+            <div class="about-card" data-aos="fade-right">
+              <div class="card-icon">👋</div>
+
+              <h3>Who I Am</h3>
+
+              <p>
+                I'm someone who enjoys creating things—from websites and mobile
+                apps to small creative experiments. I like simple designs,
+                smooth user experiences, and constantly learning something new.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="about-card" data-aos="fade-left">
+              <div class="card-icon">💜</div>
+
+              <h3>What I Build</h3>
+
+              <ul class="build-list">
+                <li>🌐 Responsive Websites</li>
+                <li>📱 React Native Apps</li>
+                <li>🎨 Modern UI Designs</li>
+                <li>🤖 AI & Creative Projects</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="toolbox" data-aos="fade-up">
+            <h2>🛠 My Toolbox</h2>
+
+            <p>Technologies and tools I enjoy working with.</p>
+
+            <div class="skills">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Bootstrap</span>
+              <span>React</span>
+              <span>React Native</span>
+              <span>Python</span>
+              <span>C</span>
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Firebase</span>
+              <span>Figma</span>
+              <span>Canva</span>
+              <span>VS Code</span>
+            </div>
+          </div>
+
+          <div class="currently" data-aos="fade-up">
+            <h2>🌱 Currently</h2>
+
+            <div class="current-grid">
+              <div class="current-card">
+                <div class="current-icon">📚</div>
+                <h3>Learning</h3>
+                <p>
+                  React Native, Data Structures & Algorithms, and improving my
+                  UI design skills.
+                </p>
+              </div>
+
+              <div class="current-card">
+                <div class="current-icon">🚀</div>
+                <h3>Building</h3>
+                <p>
+                  Creative web apps, mobile apps, VS Code extensions, and
+                  personal projects.
+                </p>
+              </div>
+
+              <div class="current-card">
+                <div class="current-icon">🎯</div>
+                <h3>Goal</h3>
+                <p>
+                  Become a software developer who builds products that are
+                  simple, useful, and beautiful.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="beyond-code" data-aos="fade-up">
+            <h2>🌙 Beyond Code</h2>
+
+            <p class="beyond-subtitle">
+              A few things that inspire me outside of programming.
+            </p>
+
+            <div class="beyond-grid">
+              <div class="beyond-card">
+                <div class="emoji">🎧</div>
+                <h3>Music</h3>
+                <p>Almost every project starts with headphones on.</p>
+              </div>
+
+              <div class="beyond-card">
+                <div class="emoji">🎨</div>
+                <h3>Drawing</h3>
+                <p>Sketching ideas and experimenting with creativity.</p>
+              </div>
+
+              <div class="beyond-card">
+                <div class="emoji">📚</div>
+                <h3>Reading</h3>
+                <p>Learning something new, one page at a time.</p>
+              </div>
+
+              <div class="beyond-card">
+                <div class="emoji">🍿</div>
+                <h3>Cozy Movies</h3>
+                <p>Relaxing with calm stories and beautiful visuals.</p>
+              </div>
+
+              <div class="beyond-card">
+                <div class="emoji">🤖</div>
+                <h3>Exploring AI</h3>
+                <p>Trying new AI tools and building fun experiments.</p>
+              </div>
+
+              <div class="beyond-card">
+                <div class="emoji">💡</div>
+                <h3>Creating</h3>
+                <p>If an idea feels exciting, I love bringing it to life.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="projects-container">
+          <div class="projects-header" data-aos="fade-up">
+            <p class="section-tag">MY WORK</p>
+
+            <h1>Things I've Built</h1>
+
+            <p class="section-desc">
+              Every project taught me something new— from designing interfaces
+              to solving real problems with code.
+            </p>
+          </div>
+
+          <div class="project-card reverse" data-aos="fade-up">
+            <div class="project-image">
+              <img
+                src="assets/portfolio.png"
+                alt="Personal portfolio website screenshot"
+                loading="lazy"
+              />
+
+              <div class="project-badge">Personal</div>
+            </div>
+
+            <div class="project-info">
+              <h2>💜 Personal Portfolio</h2>
+
+              <p class="project-desc">
+                A modern and fully responsive portfolio website built to
+                showcase my projects, skills, and journey as a frontend
+                developer. Designed with smooth animations, glassmorphism,
+                interactive effects, and a clean purple aesthetic to create an
+                engaging user experience.
+              </p>
+
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Bootstrap</span>
+                <span>AOS</span>
+                <span>tsParticles</span>
+              </div>
+
+              <div class="project-buttons">
+                <a
+                  href="https://your-portfolio-link.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="live-btn"
+                >
+                  Live Demo
+                </a>
+
+                <a
+                  href="https://github.com/Chandanan14/portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="github-btn"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-aos="fade-up">
+            <div class="project-image">
+              <img
+                src="assets/cozydo.jpeg"
+                alt="CozyDo app screenshot"
+                loading="lazy"
+              />
+
+              <div class="project-badge">Featured</div>
+            </div>
+
+            <div class="project-info">
+              <h2>📱 CozyDo</h2>
+
+              <p class="project-desc">
+                A cozy productivity app that makes task management feel calm,
+                rewarding, and enjoyable. Designed with a clean interface and
+                thoughtful interactions to help users stay organized.
+              </p>
+
+              <div class="project-tech">
+                <span>React Native</span>
+                <span>Expo</span>
+                <span>Async Storage</span>
+              </div>
+
+              <div class="project-buttons">
+                <a
+                  href="https://cozydo-one.vercel.app/"
+                  class="live-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                </a>
+
+                <a
+                  href="https://github.com/Chandanan14/cozydo-app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="github-btn"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reverse" data-aos="fade-up">
+            <div class="project-image">
+              <img
+                src="images/melofi.png"
+                alt="Melofi music player screenshot"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="project-info">
+              <h2>🎵 Melofi</h2>
+
+              <p class="project-desc">
+                A cozy music player with a modern interface, smooth animations,
+                and an immersive listening experience built using React Native.
+              </p>
+
+              <div class="project-tech">
+                <span>React Native</span>
+                <span>Expo</span>
+                <span>TypeScript</span>
+              </div>
+
+              <div class="project-buttons">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="live-btn"
+                  >Live Demo</a
+                >
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="github-btn"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-aos="fade-up">
+            <div class="project-image">
+              <img
+                src="assets/codexplain.png"
+                alt="Codexplain VS Code extension screenshot"
+                loading="lazy"
+              />
+
+              <div class="project-badge">Featured</div>
+            </div>
+
+            <div class="project-info">
+              <h2>💻 Codexplain</h2>
+
+              <p class="project-desc">
+                An AI-powered VS Code extension that helps developers understand
+                code faster by explaining functions, generating comments,
+                analyzing files, and providing coding insights directly inside
+                the editor.
+              </p>
+
+              <div class="project-tech">
+                <span>TypeScript</span>
+                <span>VS Code API</span>
+                <span>Ollama</span>
+                <span>AI</span>
+              </div>
+
+              <div class="project-buttons">
+                <a
+                  href="https://marketplace.visualstudio.com/items?itemName=chandanaN.codexplain-AI"
+                  class="live-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+
+                <a
+                  href="https://github.com/Chandanan14/Codexplain"
+                  class="github-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reverse" data-aos="fade-up">
+            <div class="project-image">
+              <img
+                src="assets/vtclone.png"
+                alt="Votary Tech Clone screenshot"
+                loading="lazy"
+              />
+
+              <div class="project-badge">Responsive</div>
+            </div>
+
+            <div class="project-info">
+              <h2>💼 Votary Tech Clone</h2>
+
+              <p class="project-desc">
+                A pixel-perfect recreation of the Votary Tech website built to
+                practice responsive layouts, smooth animations, reusable
+                components, and modern frontend development techniques.
+              </p>
+
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Bootstrap</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-buttons">
+                <a
+                  href="https://votarytech.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="live-btn"
+                  >Live Demo</a
+                >
+
+                <a
+                  href="https://github.com/Chandanan14/Mcware-Internship/tree/main/internship_project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="github-btn"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-aos="fade-up">
+            <div class="project-image">
+              <img
+                src="assets/cloudlet.png"
+                alt="Cloudlet weather app screenshot"
+                loading="lazy"
+              />
+
+              <div class="project-badge">Complete</div>
+            </div>
+
+            <div class="project-info">
+              <h2>🌤 Cloudlet</h2>
+
+              <p class="project-desc">
+                A responsive weather application that provides real-time weather
+                updates, 7-day forecasts, animated backgrounds, and
+                location-based information with a clean and modern interface.
+              </p>
+
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Weather API</span>
+              </div>
+
+              <div class="project-buttons">
+                <a
+                  href="https://cloudlet-weatherapp.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="live-btn"
+                  >View Demo</a
+                >
+
+                <a
+                  href="https://github.com/Chandanan14/Mcware-Internship/tree/main/js-task"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="github-btn"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="projects-end" data-aos="zoom-in">
+            <h2>More Coming Soon 🚀</h2>
+
+            <p>
+              I'm always experimenting with new ideas and building something
+              interesting. This portfolio will continue growing.
+            </p>
+
+            <a
+              href="https://github.com/Chandanan14"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn1"
+            >
+              See More on GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section workflow" id="workflow">
+        <div class="workflow-container">
+          <div class="workflow-header" data-aos="fade-up">
+            <p class="section-tag">HOW I WORK</p>
+
+            <h1 style="color: #fff">From Idea to Reality</h1>
+
+            <p class="section-desc">
+              Every project follows a simple process that helps me turn ideas
+              into clean, functional experiences.
+            </p>
+          </div>
+
+          <div class="workflow-grid">
+            <div class="workflow-card" data-aos="zoom-in">
+              <div class="workflow-icon">💡</div>
+              <h3>Idea</h3>
+              <p>
+                Every project starts with curiosity, research, and understanding
+                the problem.
+              </p>
+            </div>
+
+            <div class="arrow" aria-hidden="true">→</div>
+
+            <div class="workflow-card" data-aos="zoom-in" data-aos-delay="100">
+              <div class="workflow-icon">🎨</div>
+              <h3>Design</h3>
+              <p>
+                Creating simple layouts that focus on usability and beautiful
+                design.
+              </p>
+            </div>
+
+            <div class="arrow" aria-hidden="true">→</div>
+
+            <div class="workflow-card" data-aos="zoom-in" data-aos-delay="200">
+              <div class="workflow-icon">💻</div>
+              <h3>Build</h3>
+              <p>
+                Turning designs into responsive websites and mobile
+                applications.
+              </p>
+            </div>
+
+            <div class="arrow" aria-hidden="true">→</div>
+
+            <div class="workflow-card" data-aos="zoom-in" data-aos-delay="300">
+              <div class="workflow-icon">🧪</div>
+              <h3>Improve</h3>
+              <p>
+                Testing, refining and polishing every interaction before launch.
+              </p>
+            </div>
+
+            <div class="arrow" aria-hidden="true">→</div>
+
+            <div class="workflow-card" data-aos="zoom-in" data-aos-delay="400">
+              <div class="workflow-icon">🚀</div>
+              <h3>Launch</h3>
+              <p>
+                Sharing the project, collecting feedback and continuously
+                improving it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-container" data-aos="zoom-in">
+          <p class="section-tag">LET'S CONNECT</p>
+
+          <h1>Let's Build Something Together 💜</h1>
+
+          <p class="contact-text">
+            Whether it's a website, a mobile app, a creative idea, or just a
+            friendly conversation, I'd love to hear from you. My inbox is always
+            open.
+          </p>
+
+          <div class="contact-buttons">
+            <a href="mailto:chandananofficial@gmail.com" class="btn1">
+              📧 Email Me
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/chandanan14/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn2"
+            >
+              💼 LinkedIn
+            </a>
+
+            <a
+              href="https://github.com/Chandanan14"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn2"
+            >
+              💻 GitHub
+            </a>
+          </div>
+
+          <div class="contact-note">
+            <span>🟢 Available for internships and collaborative projects</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-container" data-aos="fade-up">
+          <h2 style="color: #8f48d8">Thanks for visiting 💜</h2>
+
+          <p class="footer-text">
+            Built with HTML, CSS, JavaScript, Bootstrap, and lots of curiosity.
+          </p>
+
+          <p class="footer-text">Let's create something awesome together.</p>
+
+          <div class="footer-links">
+            <a
+              href="https://github.com/Chandanan14"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-github"></i> GitHub
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/chandanan14/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+
+            <a href="mailto:chandananofficial@gmail.com">
+              <i class="fas fa-envelope"></i> Email
+            </a>
+          </div>
+
+          <hr class="footer-line" />
+
+          <p style="color: #fff">Crafted with 💜 by Chandana</p>
+
+          <p class="copyright">© 2026 Chandana. All rights reserved.</p>
+        </div>
+      </footer>
+    </main>
+
+    <button id="backToTop" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <div class="loader">
+      <h1>Welcome to my portfolio!</h1>
+
+      <p>Loading...</p>
+
+      <div class="loading-bar">
+        <div class="loading-fill"></div>
+      </div>
+    </div>
+
+  
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+      <script src="script.js"></script>
+    
+  </body>
+</html>
