@@ -97,12 +97,6 @@ I created this portfolio to:
 
 ---
 
-## 📸 Screenshots
-
-(Add screenshots of your website here)
-
----
-
 ## 📌 Projects Featured
 
 Some projects showcased in this portfolio:
