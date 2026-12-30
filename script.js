@@ -116,10 +116,10 @@
         // ================= TYPING EFFECT =================
 
         const text = [
-          "Frontend Developer",
-          "UI Enthusiast",
-          "React Native Developer",
-          "Creative Coder",
+          "an Aspiring AI Engineer",
+          "an AI Engineering Learner",
+          "a Python Developer",
+          "a Software Developer",
         ];
 
         let textIndex = 0;
@@ -311,13 +311,3 @@
           }
         });
       })();
-
-
-      document.addEventListener("click", (e) => {
-    if (
-        !navMenu.contains(e.target) &&
-        !menuToggle.contains(e.target)
-    ) {
-        navMenu.classList.remove("active");
-    }
-});
